@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silsilah Keluarga Besar</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f6fa;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background: #164e63;
+            color: white;
+            padding: 30px 15px;
+        }
+
+        .card {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #164e63;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Keluarga Besar</h1>
+        <p>Menjaga silsilah dan persaudaraan</p>
+    </header>
+
+    <div class="card">
+        <h2>Asal Keturunan</h2>
+        <p>Kakek dan Nenek</p>
+        <p>Generasi Pertama</p>
+    </div>
+
+    <div class="card">
+        <h2>Data Anggota Keluarga</h2>
+        <p>Informasi seluruh anggota keluarga.</p>
+    </div>
+
+    <div class="card">
+        <h2>Jadwal Pertemuan</h2>
+        <p>Informasi kegiatan keluarga besar.</p>
+    </div>
+
+</body>
+</html>
