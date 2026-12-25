@@ -2,59 +2,226 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Silsilah Keluarga Besar</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keluarga Besar</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f3f6fa;
-            margin: 0;
-            text-align: center;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        header {
-            background: #164e63;
-            color: white;
-            padding: 30px 15px;
-        }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #243447;
+}
 
-        .card {
-            background: white;
-            margin: 20px;
-            padding: 20px;
-            border-radius: 12px;
-        }
+header {
+    background: #164e63;
+    color: white;
+    padding: 28px 15px;
+    text-align: center;
+}
 
-        h2 {
-            color: #164e63;
-        }
-    </style>
+header h1 {
+    margin: 0 0 8px;
+}
+
+nav {
+    background: #0e3949;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 10px;
+    font-size: 13px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+h2 {
+    color: #164e63;
+    margin-top: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 20px;
+    background: #dff3f3;
+    border-radius: 14px;
+}
+
+.family {
+    border-left: 3px solid #0e7490;
+    padding: 10px 15px;
+    margin: 15px 0;
+}
+
+.member {
+    background: #e0f2fe;
+    padding: 12px;
+    border-radius: 9px;
+    margin: 8px 0;
+}
+
+button {
+    background: #0e7490;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #164e63;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 480px) {
+    nav a {
+        font-size: 12px;
+        padding: 7px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Keluarga Besar</h1>
-        <p>Menjaga silsilah dan persaudaraan</p>
-    </header>
+<header>
+    <h1>Keluarga Besar</h1>
+    <p>Merajut Silaturahmi, Menjaga Silsilah</p>
+</header>
 
-    <div class="card">
-        <h2>Asal Keturunan</h2>
-        <p>Kakek dan Nenek</p>
-        <p>Generasi Pertama</p>
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#silsilah">Silsilah</a>
+    <a href="#anggota">Anggota</a>
+    <a href="#jadwal">Jadwal</a>
+    <a href="#admin">Admin</a>
+</nav>
+
+<main class="container">
+
+<section id="beranda" class="hero">
+    <h2>Selamat Datang</h2>
+    <p>
+    Website keluarga besar sebagai tempat
+    menyimpan sejarah dan garis keturunan keluarga.
+    </p>
+    <p>Generasi demi generasi, tetap satu keluarga.</p>
+</section>
+
+<section id="silsilah" class="card">
+    <h2>🌳 Silsilah Keluarga</h2>
+
+    <div class="family">
+        <div class="member">
+            <strong>Kakek</strong>
+            <p>Generasi 1</p>
+        </div>
+
+        <div class="member">
+            <strong>Nenek</strong>
+            <p>Generasi 1</p>
+        </div>
+
+        <div class="family">
+            <div class="member">
+                <strong>Anak Pertama</strong>
+                <p>Generasi 2</p>
+            </div>
+
+            <div class="member">
+                <strong>Anak Kedua</strong>
+                <p>Generasi 2</p>
+            </div>
+
+            <div class="member">
+                <strong>Anak Ketiga</strong>
+                <p>Generasi 2</p>
+            </div>
+        </div>
     </div>
 
-    <div class="card">
-        <h2>Data Anggota Keluarga</h2>
-        <p>Informasi seluruh anggota keluarga.</p>
+    <p><em>Ini masih contoh. Data asli akan kita masukkan nanti.</em></p>
+</section>
+
+<section id="anggota" class="card">
+    <h2>👨‍👩‍👧‍👦 Data Anggota Keluarga</h2>
+
+    <div class="member">
+        <strong>Nama Anggota 1</strong>
+        <p>Generasi: 2</p>
     </div>
 
-    <div class="card">
-        <h2>Jadwal Pertemuan</h2>
-        <p>Informasi kegiatan keluarga besar.</p>
+    <div class="member">
+        <strong>Nama Anggota 2</strong>
+        <p>Generasi: 2</p>
     </div>
+
+    <div class="member">
+        <strong>Nama Anggota 3</strong>
+        <p>Generasi: 3</p>
+    </div>
+</section>
+
+<section id="jadwal" class="card">
+    <h2>📅 Jadwal Pertemuan Keluarga</h2>
+    <p>Informasi kegiatan keluarga besar.</p>
+
+    <div class="member">
+        <strong>Pertemuan Keluarga</strong>
+        <p>Tanggal: Akan ditentukan</p>
+        <p>Lokasi: Akan ditentukan</p>
+    </div>
+</section>
+
+<section id="admin" class="card">
+    <h2>🔐 Area Admin</h2>
+    <p>
+    Fitur pengelolaan data keluarga akan
+    kita buat pada tahap berikutnya.
+    </p>
+    <button onclick="alert('Fitur login admin akan dibuat pada tahap berikutnya!')">
+        Login Admin
+    </button>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Keluarga Besar</p>
+    <p>Menjaga Hubungan, Merawat Keturunan</p>
+</footer>
 
 </body>
 </html>
